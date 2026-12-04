@@ -526,6 +526,19 @@ body.is-locked {
   font-size: var(--neuwo-font-size-xl);
 }
 
+.format-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--neuwo-space-2);
+}
+
+.format-card__market {
+  font-family: var(--neuwo-font-text);
+  font-size: var(--neuwo-font-size-base);
+  font-weight: var(--neuwo-font-weight-normal);
+  color: var(--neuwo-color-text-muted);
+}
+
 .format-card__text {
   display: -webkit-box;
   margin: 0;
@@ -579,6 +592,10 @@ body.is-locked {
   font-weight: var(--neuwo-font-weight-extrabold);
   line-height: var(--neuwo-line-height-heading);
   color: var(--neuwo-color-heading);
+}
+
+.visual__placeholder--soon .visual__placeholder-kicker {
+  color: var(--neuwo-color-blue);
 }
 
 .visual__img {
@@ -1014,4 +1031,28 @@ body.is-locked {
   .detail.is-swapping .detail__inner {
     animation: none;
   }
+}
+
+/* ---------- quiet link to the Labs page, and the Labs page notes ---------- */
+.labs-link {
+  margin: var(--neuwo-space-10) 0 0;
+  font-size: var(--neuwo-font-size-sm);
+  color: var(--neuwo-color-text-muted);
+  text-align: center;
+}
+
+.labs-link a {
+  color: var(--neuwo-color-grey-400);
+  text-underline-offset: 0.2em;
+  transition: color var(--neuwo-transition-fast);
+}
+
+.labs-link a:hover {
+  color: var(--neuwo-color-white);
+}
+
+.labs-note {
+  margin: var(--neuwo-space-3) 0 0;
+  font-size: var(--neuwo-font-size-sm);
+  color: var(--neuwo-color-text-muted);
 }

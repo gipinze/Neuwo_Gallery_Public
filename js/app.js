@@ -3,7 +3,9 @@
   'use strict';
   var DATA = JSON.parse(document.getElementById('data').textContent || '{}');
   var cats = DATA.categories || [], formats = DATA.formats || [], features = DATA.features || [];
-  var catName = {}; cats.forEach(function (c) { catName[c.id] = c.title; });
+  var catName = {}, catOpt = {}; cats.forEach(function (c) { catName[c.id] = c.title; catOpt[c.id] = !!c.optional; });
+  /* "Sticky footer (adhesion / anchor ad)": the name with its market name in brackets */
+  function full(f) { return f.market ? f.name + ' (' + f.market + ')' : f.name; }
   var $ = function (id) { return document.getElementById(id); };
   var state = { cat: 'all', q: '', list: formats.slice(), current: -1 };
 
@@ -13,7 +15,7 @@
       if (k === 'text') n.textContent = attrs[k];
       else if (k === 'html') n.innerHTML = attrs[k];
       else if (k.slice(0, 2) === 'on') n.addEventListener(k.slice(2), attrs[k]);
-      else n.setAttribute(k, attrs[k]);
+      else if (attrs[k] != null) n.setAttribute(k, attrs[k]);
     });
     (kids || []).forEach(function (c) { if (c) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
     return n;
@@ -28,13 +30,17 @@
   }
   function badge(text, attrs) { return el('neuwo-badge', attrs || {}, [text]); }
 
-  /* picture with a placeholder until it loads */
+  /* picture with a placeholder until it loads; "soon" formats show only the placeholder and never request the file */
   function picture(f, big, bare) {
+    if (f.soon) return [el('div', { class: 'visual__placeholder visual__placeholder--soon neuwo-background__gradient', role: big ? 'img' : null, 'aria-label': big ? (f.name + ': picture coming soon') : null, 'aria-hidden': big ? null : 'true' }, [
+      el('span', { class: 'neuwo-eyebrow visual__placeholder-kicker', text: 'Coming soon' }),
+      el('strong', { class: 'visual__placeholder-name', text: f.name })
+    ])];
     var ph = el('div', { class: 'visual__placeholder neuwo-background__gradient', 'aria-hidden': 'true' }, bare ? [] : [
       el('span', { class: 'neuwo-eyebrow visual__placeholder-kicker', text: catName[f.category] || 'Neuwo' }),
       el('strong', { class: 'visual__placeholder-name', text: f.name })
     ]);
-    var img = el('img', { class: 'visual__img', src: f.image, alt: big ? (f.name + ' format, shown step by step') : '', loading: big ? 'eager' : 'lazy', decoding: 'async', width: '1600', height: '1140' });
+    var img = el('img', { class: 'visual__img', src: f.image, alt: big ? (f.name + ', shown on a page') : '', loading: big ? 'eager' : 'lazy', decoding: 'async', width: '1600', height: '1140' });
     img.addEventListener('load', function () { img.classList.add('is-loaded'); ph.style.visibility = 'hidden'; });
     img.addEventListener('error', function () { img.remove(); });
     return [ph, img];
@@ -42,7 +48,8 @@
 
   /* hero stats */
   var nFilms = formats.reduce(function (a, f) { return a + (f.films || []).length; }, 0);
-  [[formats.length, 'ad formats'], [cats.length, 'families'], [features.length, 'smart features'], [nFilms, 'short films']].forEach(function (s) {
+  var nFam = cats.filter(function (c) { return !c.optional; }).length;
+  if ($('hero-stats')) [[formats.length, 'ad formats'], [nFam, 'families'], [features.length, 'smart features'], [nFilms, 'short films']].forEach(function (s) {
     $('hero-stats').appendChild(el('li', { class: 'stats-panel__cell' }, [
       el('span', { class: 'stats-panel__num', text: String(s[0]) }),
       el('span', { class: 'stats-panel__desc', text: s[1] })
@@ -51,7 +58,7 @@
   document.querySelectorAll('.hero__text > *').forEach(function (n, i) { n.style.animationDelay = (i * 70) + 'ms'; });
 
   /* hero art: three format pictures */
-  ['interscroller', 'in-image', 'topscroll'].forEach(function (id) {
+  if ($('hero-art')) ['interscroller', 'in-image', 'topscroll'].forEach(function (id) {
     var f = formats.find(function (x) { return x.id === id; }) || formats[0]; if (!f) return;
     $('hero-art').appendChild(el('div', { class: 'hero__tile' }, picture(f, false, true)));
   });
@@ -61,7 +68,7 @@
     var box = $('chips'); box.textContent = '';
     [{ id: 'all', title: 'All' }].concat(cats).forEach(function (c) {
       var n = c.id === 'all' ? formats.length : formats.filter(function (f) { return f.category === c.id; }).length;
-      var b = pill(c.title, state.cat === c.id, function () { state.cat = c.id; render(); }, n);
+      var b = pill(c.optional ? c.title + ' (optional)' : c.title, state.cat === c.id, function () { state.cat = c.id; render(); }, n);
       b.setAttribute('data-cat', c.id);
       box.appendChild(b);
     });
@@ -69,7 +76,7 @@
 
   function matches(f, q) {
     if (!q) return true;
-    var hay = [f.name, f.pitch, (f.points || []).join(' '), catName[f.category], (f.films || []).map(function (x) { return x.label + ' ' + (x.device === 'phone' ? 'phone mobile' : 'desktop'); }).join(' ')].join(' ').toLowerCase();
+    var hay = [f.name, f.market || '', f.optional ? 'optional next level' : '', f.pitch, (f.points || []).join(' '), catName[f.category], (f.films || []).map(function (x) { return x.label + ' ' + (x.device === 'phone' ? 'phone mobile' : 'desktop'); }).join(' ')].join(' ').toLowerCase();
     return q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
   }
 
@@ -81,11 +88,15 @@
       fb.appendChild(document.createTextNode(n + (n === 1 ? ' film' : ' films')));
       thumb.appendChild(fb);
     }
-    var btn = el('button', { type: 'button', class: 'format-card__button', 'aria-label': f.name + ': open details', onclick: function () { open(i, btn); } }, [
+    var btn = el('button', { type: 'button', class: 'format-card__button', 'aria-label': full(f) + ': open details', onclick: function () { open(i, btn); } }, [
       thumb,
       el('span', { class: 'format-card__body' }, [
-        badge(catName[f.category] || '', { size: 's', uppercase: '' }),
-        el('h3', { class: 'format-card__title', text: f.name }),
+        el('span', { class: 'format-card__badges' }, [
+          badge(catName[f.category] || '', { size: 's', uppercase: '' }),
+          f.optional ? badge('Optional', { size: 's', uppercase: '', variant: 'green' }) : null,
+          f.soon ? badge('Coming soon', { size: 's', uppercase: '', borderless: '' }) : null
+        ]),
+        el('h3', { class: 'format-card__title' }, [f.name, f.market ? el('span', { class: 'format-card__market', text: ' (' + f.market + ')' }) : null]),
         f.pitch ? el('p', { class: 'format-card__text', text: f.pitch }) : null,
         el('span', { class: 'format-card__more', html: 'See the format <span class="format-card__arrow" aria-hidden="true">&rarr;</span>' })
       ])
@@ -106,7 +117,7 @@
   }
 
   /* features */
-  features.forEach(function (f) {
+  if ($('feat-grid')) features.forEach(function (f) {
     $('feat-grid').appendChild(el('li', { class: 'feature-card' }, [
       el('span', { class: 'feature-card__icon', html: ICON_SPARK }),
       el('h3', { class: 'feature-card__title', text: f.name }),
@@ -122,9 +133,9 @@
     var f = state.list[i]; if (!f) return;
     state.current = i; lastFocus = from || lastFocus;
     stopVideos();
-    $('d-cat').textContent = catName[f.category] || '';
+    $('d-cat').textContent = (catName[f.category] || '') + (f.optional ? ' · optional' : '');
     $('d-pos').textContent = (i + 1) + ' / ' + state.list.length;
-    $('d-title').textContent = f.name;
+    $('d-title').textContent = full(f);
     $('d-pitch').textContent = f.pitch || '';
     $('d-pitch').hidden = !f.pitch;
     var pts = $('d-points'); pts.textContent = '';
