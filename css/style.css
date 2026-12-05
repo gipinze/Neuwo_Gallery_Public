@@ -1056,3 +1056,8 @@ body.is-locked {
   font-size: var(--neuwo-font-size-sm);
   color: var(--neuwo-color-text-muted);
 }
+
+/* Labs page headline: same responsive sizes as the gallery hero, so it never runs off a phone screen */
+h1.section-head__title { font-size: var(--neuwo-font-size-4xl); overflow-wrap: anywhere; }
+@media (min-width: 48rem) { h1.section-head__title { font-size: var(--neuwo-font-size-5xl); } }
+@media (min-width: 64rem) { h1.section-head__title { font-size: var(--neuwo-font-size-6xl); } }
