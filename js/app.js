@@ -40,7 +40,7 @@
       el('span', { class: 'neuwo-eyebrow visual__placeholder-kicker', text: catName[f.category] || 'Neuwo' }),
       el('strong', { class: 'visual__placeholder-name', text: f.name })
     ]);
-    var img = el('img', { class: 'visual__img', src: f.image, alt: big ? (f.name + ', shown on a page') : '', loading: big ? 'eager' : 'lazy', decoding: 'async', width: '1600', height: '1140' });
+    var img = el('img', { class: 'visual__img', src: f.image, alt: big ? (f.name + ', shown on a page') : '', loading: big ? 'eager' : 'lazy', decoding: 'async', width: '1800', height: '720' });
     img.addEventListener('load', function () { img.classList.add('is-loaded'); ph.style.visibility = 'hidden'; });
     img.addEventListener('error', function () { img.remove(); });
     return [ph, img];
@@ -76,7 +76,7 @@
 
   function matches(f, q) {
     if (!q) return true;
-    var hay = [f.name, f.market || '', f.optional ? 'optional next level' : '', f.pitch, (f.points || []).join(' '), catName[f.category], (f.films || []).map(function (x) { return x.label + ' ' + (x.device === 'phone' ? 'phone mobile' : 'desktop'); }).join(' ')].join(' ').toLowerCase();
+    var hay = [f.name, f.market || '', f.optional ? 'optional next level' : '', f.pitch, (f.points || []).join(' '), catName[f.category], (f.films || []).map(function (x) { return x.label + ' ' + (x.device === 'phone' ? 'phone mobile' : x.device); }).join(' ')].join(' ').toLowerCase();
     return q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
   }
 
@@ -143,20 +143,22 @@
     pts.hidden = !(f.points || []).length;
     var pic = $('d-pic'); pic.textContent = ''; picture(f, true).forEach(function (n) { pic.appendChild(n); });
     var films = f.films || [];
-    var hasD = films.some(function (x) { return x.device === 'desktop'; }), hasP = films.some(function (x) { return x.device === 'phone'; });
-    film.device = hasD ? (hasP && window.matchMedia('(max-width: 37.5rem)').matches ? 'phone' : 'desktop') : 'phone';
+    // devices in this order (8 Dec 2026: + tablet); the first one present, or the phone on a narrow screen
+    var DEVS = [['desktop', 'Desktop'], ['tablet', 'Tablet'], ['phone', 'Phone']];
+    var present = DEVS.filter(function (d) { return films.some(function (x) { return x.device === d[0]; }); });
+    var narrow = window.matchMedia('(max-width: 37.5rem)').matches;
+    film.device = present.length ? present[0][0] : 'desktop';
+    if (narrow && present.some(function (d) { return d[0] === 'phone'; })) film.device = 'phone';
     film.idx = 0;
     $('d-films').hidden = !films.length;
     var seg = $('d-seg'); seg.textContent = '';
-    if (hasD && hasP) {
-      var s = el('neuwo-segmented', { name: 'device', label: 'Device', value: film.device, 'no-error-line': '' }, [
-        el('option', { value: 'desktop', text: 'Desktop' }),
-        el('option', { value: 'phone', text: 'Phone' })
-      ]);
+    if (present.length > 1) {
+      var s = el('neuwo-segmented', { name: 'device', label: 'Device', value: film.device, 'no-error-line': '' },
+        present.map(function (d) { return el('option', { value: d[0], text: d[1] }); }));
       s.addEventListener('change', function () { film.device = s.value; film.idx = 0; renderFilms(f, true); });
       seg.appendChild(s);
     } else if (films.length) {
-      seg.appendChild(badge(hasD ? 'Desktop' : 'Phone'));
+      seg.appendChild(badge(present[0][1]));
     }
     renderFilms(f, false);
     if (!dlg.open) { dlg.showModal(); document.body.classList.add('is-locked'); }
@@ -174,7 +176,7 @@
     });
     var stage = $('d-stage'); stage.textContent = '';
     var x = list[film.idx]; if (!x) return;
-    var v = el('video', { controls: '', muted: '', playsinline: '', preload: 'none', poster: x.poster, width: String(x.w), height: String(x.h), 'aria-label': x.label + ', ' + (x.device === 'phone' ? 'phone' : 'desktop') + ' film' }, [
+    var v = el('video', { controls: '', muted: '', playsinline: '', preload: 'none', poster: x.poster, width: String(x.w), height: String(x.h), 'aria-label': x.label + ', ' + x.device + ' film' }, [
       el('source', { src: x.webm, type: 'video/webm' }),
       el('source', { src: x.mp4, type: 'video/mp4' })
     ]);
