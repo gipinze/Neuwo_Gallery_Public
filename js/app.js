@@ -82,11 +82,10 @@
 
   function card(f, i) {
     var thumb = el('span', { class: 'format-card__thumb' }, picture(f, false, true));
-    var n = (f.films || []).length;
-    if (n) {
-      var fb = el('neuwo-badge', { class: 'format-card__films', variant: 'green', size: 's', html: ICON_FILM });
+    var n = (f.films || []).length, fb = null;
+    if (n) { // in the tag row (8 Dec 2026): on the picture it covered the phone of the wireframe still
+      fb = el('neuwo-badge', { class: 'format-card__films', variant: 'green', size: 's', html: ICON_FILM });
       fb.appendChild(document.createTextNode(n + (n === 1 ? ' film' : ' films')));
-      thumb.appendChild(fb);
     }
     var btn = el('button', { type: 'button', class: 'format-card__button', 'aria-label': full(f) + ': open details', onclick: function () { open(i, btn); } }, [
       thumb,
@@ -94,7 +93,8 @@
         el('span', { class: 'format-card__badges' }, [
           badge(catName[f.category] || '', { size: 's', uppercase: '' }),
           f.optional ? badge('Optional', { size: 's', uppercase: '', variant: 'green' }) : null,
-          f.soon ? badge('Coming soon', { size: 's', uppercase: '', borderless: '' }) : null
+          f.soon ? badge('Coming soon', { size: 's', uppercase: '', borderless: '' }) : null,
+          fb
         ]),
         el('h3', { class: 'format-card__title' }, [f.name, f.market ? el('span', { class: 'format-card__market', text: ' (' + f.market + ')' }) : null]),
         f.pitch ? el('p', { class: 'format-card__text', text: f.pitch }) : null,

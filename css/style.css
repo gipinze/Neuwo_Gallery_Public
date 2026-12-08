@@ -498,10 +498,8 @@ body.is-locked {
 }
 
 .format-card__films {
-  position: absolute;
-  inset-inline-end: var(--neuwo-space-3);
-  bottom: var(--neuwo-space-3);
-  z-index: var(--neuwo-z-content);
+  /* in the tag row, pushed to the right (8 Dec 2026: on the picture it covered the wireframe still's phone) */
+  margin-inline-start: auto;
 }
 
 .format-card__films .neuwo-badge {
