@@ -1,0 +1,46 @@
+[
+ {
+  "id": "zip-jacket-grey",
+  "name": "Fjord zip jacket, grey",
+  "price": "€129",
+  "brand": "Fjord & Pine",
+  "png": "products/zip-jacket-grey.png",
+  "webp": "products/zip-jacket-grey.webp",
+  "source": "drawn packshot (SVG, make_kit.py), colours and details matched to her outfit in assets/presenter-woman.webp",
+  "svg": "products/zip-jacket-grey.svg",
+  "crop_backup": "products/zip-jacket-grey-crop.png"
+ },
+ {
+  "id": "rib-top-white",
+  "name": "Rib knit top, white",
+  "price": "€39",
+  "brand": "Fjord & Pine",
+  "png": "products/rib-top-white.png",
+  "webp": "products/rib-top-white.webp",
+  "source": "drawn packshot (SVG, make_kit.py), colours and details matched to her outfit in assets/presenter-woman.webp",
+  "svg": "products/rib-top-white.svg",
+  "crop_backup": "products/rib-top-white-crop.png"
+ },
+ {
+  "id": "layered-necklace",
+  "name": "Layered necklace",
+  "price": "€49",
+  "brand": "Fjord & Pine",
+  "png": "products/layered-necklace.png",
+  "webp": "products/layered-necklace.webp",
+  "source": "drawn packshot (SVG, make_kit.py), colours and details matched to her outfit in assets/presenter-woman.webp",
+  "svg": "products/layered-necklace.svg",
+  "crop_backup": "products/layered-necklace-crop.png"
+ },
+ {
+  "id": "phone-case-black",
+  "name": "Pine phone case, black",
+  "price": "€29",
+  "brand": "Fjord & Pine",
+  "png": "products/phone-case-black.png",
+  "webp": "products/phone-case-black.webp",
+  "source": "drawn packshot (SVG, make_kit.py), colours and details matched to her outfit in assets/presenter-woman.webp",
+  "svg": "products/phone-case-black.svg",
+  "crop_backup": "products/phone-case-black-crop.png"
+ }
+]

@@ -1,0 +1,72 @@
+/* Northline: the publisher site (Inter + Playfair Display, v2 4 Dec), exactly as the brochure covers draw it (4 Dec 2026).
+   Font URLs are relative to this file (kit/northline/). Desktop page = 1280x800 logical viewport, phone = 390x844. */
+@font-face{font-family:'Playfair Display';font-weight:700;src:url(../fonts/playfair-display-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-weight:800;src:url(../fonts/playfair-display-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;src:url(../fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;src:url(../fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;src:url(../fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(../fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:800;src:url(../fonts/inter-latin-800-normal.woff2) format('woff2')}
+/* aliases kept so older markup keeps working */
+@font-face{font-family:'Northline Serif';font-weight:700;src:url(../fonts/playfair-display-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Northline Serif';font-weight:800;src:url(../fonts/playfair-display-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Northline Sans';font-weight:400;src:url(../fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Northline Sans';font-weight:500;src:url(../fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Northline Sans';font-weight:600;src:url(../fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Northline Sans';font-weight:700;src:url(../fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Northline Sans';font-weight:800;src:url(../fonts/inter-latin-800-normal.woff2) format('woff2')}
+/* the ad side (Fjord & Pine creative, ad labels in the Neuwo look) */
+@font-face{font-family:'Outfit';font-weight:600;src:url(../fonts/outfit-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:700;src:url(../fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans';font-weight:400;src:url(../fonts/noto-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans';font-weight:600;src:url(../fonts/noto-sans-latin-600-normal.woff2) format('woff2')}
+
+:root{--nl-ink:#0F1720;--nl-text:#111111;--nl-slate:#5B6B7A;--nl-grey:#555555;--nl-muted:#666666;--nl-line:#E6E9ED;
+  --nl-border:#ECEEF1;--nl-chrome:#EEF1F4;--nl-label-bg:#F1F3F5;--nl-label:#6B7280;--nl-bg:#FFFFFF}
+
+/* page */
+.dpage,.mpage{font-family:Inter,Arial,sans-serif;color:var(--nl-text);background:var(--nl-bg)}
+.dpage{width:1280px;height:800px;position:relative;overflow:hidden}
+.mpage{width:390px;height:844px;position:relative;overflow:hidden}
+/* header */
+.logo{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:30px;letter-spacing:-.5px;color:var(--nl-ink)}
+.logo span{color:var(--nl-slate)}
+.dhead{height:66px;display:flex;align-items:center;padding:0 90px;border-bottom:1px solid var(--nl-border);gap:44px;background:#fff}
+nav{display:flex;gap:26px;font-size:15px;font-weight:500;color:var(--nl-grey);flex:1}
+nav a.on{color:var(--nl-text);font-weight:700;box-shadow:0 2px 0 var(--nl-slate);padding-bottom:4px}
+.sub-btn{background:#111;color:#fff;font-weight:600;font-size:14px;padding:9px 18px;border-radius:20px}
+.mhead{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--nl-border);background:#fff}
+.mhead .logo{font-size:24px}
+.burger{display:flex;flex-direction:column;gap:5px}.burger i{width:22px;height:2.5px;background:#111;border-radius:2px}
+.msub{background:#111;color:#fff;font-size:12px;font-weight:600;padding:7px 12px;border-radius:14px}
+/* article */
+.dwrap{display:flex;gap:60px;padding:30px 90px 0}
+.dart{width:720px;flex:0 0 720px}
+aside{flex:1}
+.tag{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--nl-slate);margin-bottom:10px;text-transform:uppercase}
+.dart h1{font-family:'Playfair Display',Georgia,serif;font-size:38px;line-height:1.15;font-weight:700;letter-spacing:-.3px;margin-bottom:14px}
+.mart{padding:18px 18px 0}
+.mart h1{font-family:'Playfair Display',Georgia,serif;font-size:27px;line-height:1.18;font-weight:700;margin-bottom:10px}
+.by{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--nl-muted);margin-bottom:20px}
+.by b{color:#222}.av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#F2C6A8,#B9846A);margin-right:4px}
+.mart .by{font-size:12px;margin-bottom:16px}
+/* body text is drawn as grey bars */
+.lines{margin-top:22px}
+.ln{height:11px;border-radius:6px;background:var(--nl-line);margin-bottom:12px}
+.ln.sm{height:9px;margin-bottom:9px}
+/* article pictures: topic illustrations from kit/topics, cropped with object-fit */
+.nl-pic{position:relative;overflow:hidden;border-radius:6px;background:#DDE3E9}
+.nl-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mart .nl-pic.bleed{margin:0 -18px;border-radius:0}
+.cap{font-size:12px;color:var(--nl-muted);margin-top:6px}
+/* sidebar */
+.side-h{font-weight:800;font-size:15px;padding-bottom:10px;border-bottom:3px solid #111;margin-bottom:14px}
+.mr{display:flex;gap:14px;margin-bottom:6px}
+.mr span{font-family:'Playfair Display',serif;font-size:26px;font-weight:800;color:var(--nl-slate);width:20px}
+/* teaser cards (homepage, recommendations, feeds) */
+.tz-t,.te-t,.fi-t{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.25;color:#222}
+.tz-t{font-size:16px;margin-top:8px}
+.rec-h,.hp-h{font-family:Inter,Arial,sans-serif;font-weight:800;font-size:17px;margin:22px 0 12px;padding-bottom:8px;border-bottom:3px solid #111}
+.spons{font-size:12px;color:var(--nl-label);margin-top:6px}.spons b{color:#111}
+/* ad labels: the publisher's own grey label above every slot */
+.alab{height:20px;display:flex;align-items:center;justify-content:center;background:var(--nl-label-bg);color:var(--nl-label);font-size:9.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}

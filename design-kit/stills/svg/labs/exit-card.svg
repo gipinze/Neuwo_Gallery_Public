@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 360" fill="none" role="img" aria-label="Desktop, tablet and mobile ad placement - exit card" version="1.1" id="exit-card-svg82">
+  
+  <defs id="exit-card-defs9">
+    <linearGradient id="exit-card-adp-brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0AA5C3" />
+      <stop offset="100%" stop-color="#8ACB46" />
+    </linearGradient>
+    <linearGradient id="exit-card-adp-brand-soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0AA5C3" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#8ACB46" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="exit-card-adp-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0AA5C3" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#8ACB46" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="exit-card-adp-hero-img" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0AA5C3" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#8ACB46" stop-opacity="0.18" />
+    </linearGradient>
+    <pattern id="exit-card-adp-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#0AA5C3" fill-opacity="0.18" />
+    </pattern>
+    <clipPath id="exit-card-adp-desktop-clip">
+      <rect x="44" y="84" width="396" height="220" rx="8" />
+    </clipPath>
+    <clipPath id="exit-card-adp-mobile-clip">
+      <rect x="508" y="78" width="92" height="204" rx="12" />
+    </clipPath>
+    <linearGradient xlink:href="#exit-card-adp-hero-img" id="exit-card-linearGradient82" x1="27.529378" y1="325.47048" x2="145.51243" y2="443.45353" gradientTransform="scale(2.0341905,0.49159604)" gradientUnits="userSpaceOnUse" />
+    <linearGradient xlink:href="#exit-card-adp-hero-img" id="exit-card-linearGradient83" x1="381.1926" y1="172.59516" x2="440.52219" y2="231.92475" gradientTransform="scale(1.3483997,0.74161985)" gradientUnits="userSpaceOnUse" />
+    <symbol id="exit-card-adp-neuwo-logo" viewBox="0 0 320 50">
+      <path d="M0.0282218 0.0136719H35.5305C46.0147 0.0136719 51.3626 4.54132 51.3626 13.7929V45.5004C51.3626 48.43 49.7257 49.9439 46.3392 49.9439C42.9527 49.9439 41.2029 48.43 41.2029 45.5004V13.7929C41.2029 10.4987 39.2416 8.78861 35.5587 8.78861H10.1596V45.5004C10.1596 48.43 8.40992 49.9439 5.02337 49.9439C1.63683 49.9439 0 48.43 0 45.5004L0.0282218 0.0136719Z" fill="white" />
+      <path d="M109.921 0.0136959C111.163 -0.0526229 112.382 0.363942 113.319 1.17511C114.257 1.98627 114.84 3.12828 114.944 4.35911V23.8995C114.944 26.8151 113.308 28.2309 109.921 28.2309H73.7697V33.7117C73.7697 38.6178 77.2551 41.169 84.3668 41.169H109.921C113.308 41.169 114.944 42.5708 114.944 45.5004C114.944 48.4301 113.308 50 109.921 50H81.3754C69.5789 50 63.6807 44.8977 63.6807 34.5808V4.35911C63.7852 3.13338 64.3641 1.99566 65.2957 1.18525C66.2273 0.374834 67.4389 -0.0451238 68.6758 0.0136959H109.921ZM104.785 20.311V8.78864H73.7415V20.311H104.785Z" fill="white" />
+      <path d="M177.328 50H143.025C132.428 50 127.179 45.3742 127.179 36.1227V4.35909C127.179 1.42944 128.83 0.0136719 132.216 0.0136719C135.603 0.0136719 137.338 1.41542 137.338 4.35909V36.0666C137.338 39.4729 139.314 41.169 142.983 41.169H167.168V4.35909C167.168 1.42944 168.805 0.0136719 172.192 0.0136719C175.578 0.0136719 177.328 1.41542 177.328 4.35909V50Z" fill="white" />
+      <path d="M199.721 4.35909V41.169H217.529V4.35909C217.529 1.42944 219.166 0.0136719 222.665 0.0136719C226.164 0.0136719 227.688 1.41542 227.688 4.35909V41.169H242.335C244.409 41.169 245.496 40.3139 245.496 38.6178V4.35909C245.496 1.42944 247.246 0.0136719 250.632 0.0136719C254.019 0.0136719 255.768 1.41542 255.768 4.35909V37.5805C255.768 45.8789 250.957 49.9439 241.46 49.9439H189.562V4.35909C189.562 1.42944 191.198 0.0136719 194.599 0.0136719C198 0.0136719 199.721 1.42944 199.721 4.35909Z" fill="#1E1E0A" />
+      <path d="M300.555 0.0140178C313.565 0.0140178 320 5.62101 320 16.835V33.8943C320 44.5616 313.565 49.9443 300.555 49.9443H287.235C274.239 49.9443 267.903 44.5616 267.903 33.8943V16.821C267.903 5.60699 274.239 0 287.235 0L300.555 0.0140178ZM301.755 41.1693C307.117 41.1693 309.84 39.0947 309.84 34.9316V15.7837C309.84 11.0598 307.117 8.77494 301.755 8.77494H285.979C280.617 8.77494 278.007 11.0458 278.007 15.7837V34.9316C278.007 39.1368 280.617 41.1693 285.979 41.1693H301.755Z" fill="#1E1E0A" />
+    </symbol>
+  </defs>
+  <g id="exit-card-desktop" data-name="Desktop mockup">
+    
+    <g id="exit-card-desktop-chrome" data-name="Browser chrome">
+      
+      <rect id="exit-card-desktop-chrome-frame" data-name="Outer glass frame" x="32" y="44" width="420" height="272" rx="18" fill="currentColor" fill-opacity="0.05" stroke="url(#exit-card-adp-brand-soft)" stroke-width="1.5" />
+      <path id="exit-card-desktop-chrome-bar" data-name="Title bar background" d="M32 62a18 18 0 0 1 18-18h384a18 18 0 0 1 18 18v12H32z" fill="currentColor" fill-opacity="0.07" />
+      <line id="exit-card-desktop-chrome-divider" data-name="Title bar divider" x1="32" y1="74" x2="452" y2="74" stroke="url(#exit-card-adp-brand-soft)" stroke-width="1" stroke-opacity="0.45" />
+      <g id="exit-card-desktop-traffic-dots" data-name="Traffic light dots">
+        <circle cx="50" cy="59" r="3.2" fill="#0AA5C3" fill-opacity="0.9" />
+        <circle cx="62" cy="59" r="3.2" fill="#0AA5C3" fill-opacity="0.5" />
+        <circle cx="74" cy="59" r="3.2" fill="#8ACB46" fill-opacity="0.9" />
+      </g>
+      <g id="exit-card-desktop-address-pill" data-name="Address bar pill">
+        <rect x="112" y="51" width="236" height="16" rx="8" fill="currentColor" fill-opacity="0.06" stroke="url(#exit-card-adp-brand-soft)" stroke-opacity="0.35" />
+        <circle cx="124" cy="59" r="2.2" fill="#8ACB46" />
+        <line x1="134" y1="59" x2="202" y2="59" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.25" stroke-linecap="round" />
+      </g>
+      <g id="exit-card-desktop-window-controls" data-name="Window close control">
+        <line x1="414" y1="55" x2="422" y2="63" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.25" stroke-linecap="round" />
+        <line x1="422" y1="55" x2="414" y2="63" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.25" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="exit-card-desktop-screen" data-name="Browser screen" clip-path="url(#exit-card-adp-desktop-clip)">
+      
+      <g id="exit-card-desktop-screen-bg" data-name="Screen background">
+        <rect x="44" y="84" width="396" height="220" fill="url(#exit-card-adp-screen)" />
+        <rect x="44" y="84" width="396" height="220" fill="url(#exit-card-adp-dots)" />
+      </g>
+      <g id="exit-card-desktop-article" data-name="Main article column" transform="translate(0,-14)">
+        
+        <g id="exit-card-desktop-article-meta" data-name="Kicker + breadcrumb">
+          <rect x="56" y="108" width="38" height="4" rx="1" fill="#0aa5c3" fill-opacity="0.7" />
+          <rect x="98" y="108" width="60" height="4" rx="1" fill="currentColor" fill-opacity="0.25" />
+        </g>
+        <g id="exit-card-desktop-article-headline" data-name="Headline">
+          <rect x="56" y="118" width="240" height="8" rx="1.5" fill="currentColor" fill-opacity="0.6" />
+          <rect x="56" y="130" width="180" height="8" rx="1.5" fill="currentColor" fill-opacity="0.6" />
+        </g>
+        <g id="exit-card-desktop-article-byline" data-name="Byline (avatar + author)">
+          <circle cx="60" cy="148" r="3" fill="currentColor" fill-opacity="0.3" />
+          <rect x="66" y="146" width="48" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="66" y="151" width="32" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" />
+        </g>
+        <g id="exit-card-desktop-article-hero" data-name="Hero image + play button">
+          <rect x="56" y="160" width="240" height="58" rx="4" fill="url(#exit-card-adp-hero-img)" style="fill:url(#exit-card-linearGradient82)" />
+          <circle cx="176" cy="189" r="10" fill="#ffffff" fill-opacity="0.25" />
+          <path d="m 172,184 12,5 -12,5 z" fill="#ffffff" fill-opacity="0.8" />
+        </g>
+        <g id="exit-card-desktop-article-body-1" data-name="Body paragraph 1">
+          <rect x="56" y="226" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="233" width="236" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="240" width="220" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="247" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="254" width="150" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-desktop-article-body-2" data-name="Body paragraph 2">
+          <rect x="56" y="266" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="273" width="228" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="280" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="287" width="172" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-desktop-article-body-3" data-name="Body paragraph 3" transform="translate(0,33)">
+          <rect x="56" y="266" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="273" width="228" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="280" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+      </g>
+      <g id="exit-card-desktop-sidebar" data-name="Sidebar column" transform="translate(0,-14)">
+        
+        <g id="exit-card-desktop-sidebar-about" data-name="About card">
+          <rect x="308" y="108" width="124" height="36" rx="3" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.12" stroke-width="0.5" />
+          <rect x="314" y="114" width="50" height="4" rx="1" fill="currentColor" fill-opacity="0.45" />
+          <rect x="314" y="122" width="112" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="314" y="128" width="100" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="314" y="134" width="88" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <rect id="exit-card-desktop-sidebar-related-title" data-name="Related stories title" x="308" y="152" width="124" height="4" rx="1" fill="currentColor" fill-opacity="0.45" />
+        <g id="exit-card-desktop-sidebar-related-1" data-name="Related story 1">
+          <rect x="308" y="162" width="40" height="28" rx="2" fill="currentColor" fill-opacity="0.12" />
+          <rect x="352" y="162" width="80" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="352" y="169" width="70" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="352" y="175" width="60" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-desktop-sidebar-related-2" data-name="Related story 2">
+          <rect x="308" y="196" width="40" height="28" rx="2" fill="currentColor" fill-opacity="0.12" />
+          <rect x="352" y="196" width="80" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="352" y="203" width="66" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="352" y="209" width="58" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-desktop-sidebar-related-3" data-name="Related story 3">
+          <rect x="308" y="230" width="40" height="28" rx="2" fill="currentColor" fill-opacity="0.12" />
+          <rect x="352" y="230" width="80" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="352" y="237" width="72" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="352" y="243" width="54" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+      </g>
+      <rect x="44" y="84" width="396" height="220" fill="#041922" fill-opacity="0.72" /><rect x="132" y="110" width="220" height="170" rx="6" fill="#0B1A24" stroke="url(#exit-card-adp-brand-soft)" stroke-width="0.9" /><rect x="144" y="121" width="90" height="4" rx="1" fill="currentColor" fill-opacity="0.7" /><path d="M337.6 120.6 L342.4 125.4 M342.4 120.6 L337.6 125.4" stroke="#ffffff" stroke-opacity="0.7" stroke-width="0.9" stroke-linecap="round" /><rect x="144" y="136" width="34" height="20" rx="2" fill="currentColor" fill-opacity="0.12" /><rect x="184" y="139" width="120" height="3" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="184" y="146" width="80" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" /><rect x="144" y="162" width="34" height="20" rx="2" fill="currentColor" fill-opacity="0.12" /><rect x="184" y="165" width="120" height="3" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="184" y="172" width="80" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" /><rect x="144" y="188" width="34" height="20" rx="2" fill="currentColor" fill-opacity="0.12" /><rect x="184" y="191" width="120" height="3" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="184" y="198" width="80" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" /><g data-name="Ad"><rect x="144" y="216" width="196" height="52" rx="3" fill="#0AA5C3" /><use href="#exit-card-adp-neuwo-logo" x="182.00" y="232.62" width="120.00" height="18.75" /></g></g>
+    <rect id="exit-card-desktop-viewport-border" data-name="Screen inner border" x="44" y="84" width="396" height="220" rx="8" fill="none" stroke="url(#exit-card-adp-brand-soft)" stroke-opacity="0.35" stroke-width="0.75" />
+  </g>
+  <g id="exit-card-tablet" data-name="Tablet mockup" transform="translate(460.00,63.60) scale(0.6)"><rect data-name="Outer glass frame" x="30" y="70" width="424" height="248" rx="24" fill="currentColor" fill-opacity="0.05" stroke="url(#exit-card-adp-brand-soft)" stroke-width="2.50" /><rect data-name="Inner bezel" x="37" y="77" width="410" height="234" rx="19" fill="none" stroke="currentColor" stroke-opacity="0.08" stroke-width="1.2" /><circle data-name="Camera" cx="37.5" cy="194" r="2.4" fill="currentColor" fill-opacity="0.4" /><g data-name="Browser screen" clip-path="url(#exit-card-adp-desktop-clip)">
+      
+      <g data-name="Screen background">
+        <rect x="44" y="84" width="396" height="220" fill="url(#exit-card-adp-screen)" />
+        <rect x="44" y="84" width="396" height="220" fill="url(#exit-card-adp-dots)" />
+      </g>
+      <g data-name="Main article column" transform="translate(0,-14)">
+        
+        <g data-name="Kicker + breadcrumb">
+          <rect x="56" y="108" width="38" height="4" rx="1" fill="#0aa5c3" fill-opacity="0.7" />
+          <rect x="98" y="108" width="60" height="4" rx="1" fill="currentColor" fill-opacity="0.25" />
+        </g>
+        <g data-name="Headline">
+          <rect x="56" y="118" width="240" height="8" rx="1.5" fill="currentColor" fill-opacity="0.6" />
+          <rect x="56" y="130" width="180" height="8" rx="1.5" fill="currentColor" fill-opacity="0.6" />
+        </g>
+        <g data-name="Byline (avatar + author)">
+          <circle cx="60" cy="148" r="3" fill="currentColor" fill-opacity="0.3" />
+          <rect x="66" y="146" width="48" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="66" y="151" width="32" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" />
+        </g>
+        <g data-name="Hero image + play button">
+          <rect x="56" y="160" width="240" height="58" rx="4" fill="url(#exit-card-adp-hero-img)" style="fill:url(#exit-card-linearGradient82)" />
+          <circle cx="176" cy="189" r="10" fill="#ffffff" fill-opacity="0.25" />
+          <path d="m 172,184 12,5 -12,5 z" fill="#ffffff" fill-opacity="0.8" />
+        </g>
+        <g data-name="Body paragraph 1">
+          <rect x="56" y="226" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="233" width="236" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="240" width="220" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="247" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="254" width="150" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g data-name="Body paragraph 2">
+          <rect x="56" y="266" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="273" width="228" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="280" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="287" width="172" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g data-name="Body paragraph 3" transform="translate(0,33)">
+          <rect x="56" y="266" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="273" width="228" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="56" y="280" width="240" height="3" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+      </g>
+      <g data-name="Sidebar column" transform="translate(0,-14)">
+        
+        <g data-name="About card">
+          <rect x="308" y="108" width="124" height="36" rx="3" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.12" stroke-width="0.5" />
+          <rect x="314" y="114" width="50" height="4" rx="1" fill="currentColor" fill-opacity="0.45" />
+          <rect x="314" y="122" width="112" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="314" y="128" width="100" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="314" y="134" width="88" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <rect data-name="Related stories title" x="308" y="152" width="124" height="4" rx="1" fill="currentColor" fill-opacity="0.45" />
+        <g data-name="Related story 1">
+          <rect x="308" y="162" width="40" height="28" rx="2" fill="currentColor" fill-opacity="0.12" />
+          <rect x="352" y="162" width="80" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="352" y="169" width="70" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="352" y="175" width="60" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g data-name="Related story 2">
+          <rect x="308" y="196" width="40" height="28" rx="2" fill="currentColor" fill-opacity="0.12" />
+          <rect x="352" y="196" width="80" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="352" y="203" width="66" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="352" y="209" width="58" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g data-name="Related story 3">
+          <rect x="308" y="230" width="40" height="28" rx="2" fill="currentColor" fill-opacity="0.12" />
+          <rect x="352" y="230" width="80" height="3" rx="1" fill="currentColor" fill-opacity="0.35" />
+          <rect x="352" y="237" width="72" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="352" y="243" width="54" height="2.5" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+      </g>
+      <rect x="44" y="84" width="396" height="220" fill="#041922" fill-opacity="0.72" /><rect x="132" y="110" width="220" height="170" rx="6" fill="#0B1A24" stroke="url(#exit-card-adp-brand-soft)" stroke-width="0.9" /><rect x="144" y="121" width="90" height="4" rx="1" fill="currentColor" fill-opacity="0.7" /><path d="M337.6 120.6 L342.4 125.4 M342.4 120.6 L337.6 125.4" stroke="#ffffff" stroke-opacity="0.7" stroke-width="0.9" stroke-linecap="round" /><rect x="144" y="136" width="34" height="20" rx="2" fill="currentColor" fill-opacity="0.12" /><rect x="184" y="139" width="120" height="3" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="184" y="146" width="80" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" /><rect x="144" y="162" width="34" height="20" rx="2" fill="currentColor" fill-opacity="0.12" /><rect x="184" y="165" width="120" height="3" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="184" y="172" width="80" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" /><rect x="144" y="188" width="34" height="20" rx="2" fill="currentColor" fill-opacity="0.12" /><rect x="184" y="191" width="120" height="3" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="184" y="198" width="80" height="2.5" rx="1" fill="currentColor" fill-opacity="0.25" /><g data-name="Ad"><rect x="144" y="216" width="196" height="52" rx="3" fill="#0AA5C3" /><use href="#exit-card-adp-neuwo-logo" x="182.00" y="232.62" width="120.00" height="18.75" /></g></g>
+    <rect data-name="Screen inner border" x="44" y="84" width="396" height="220" rx="8" fill="none" stroke="url(#exit-card-adp-brand-soft)" stroke-opacity="0.35" stroke-width="1.2" /><rect data-name="Home indicator" x="443" y="174" width="4" height="40" rx="2" fill="url(#exit-card-adp-brand)" fill-opacity="0.6" /></g><g id="exit-card-mobile" data-name="Mobile mockup" transform="translate(260,0)">
+    
+    <g id="exit-card-mobile-chrome" data-name="Phone chrome">
+      
+      <rect id="exit-card-mobile-chrome-frame" data-name="Outer glass frame" x="500" y="60" width="108" height="240" rx="22" fill="currentColor" fill-opacity="0.05" stroke="url(#exit-card-adp-brand-soft)" stroke-width="1.5" />
+      <rect id="exit-card-mobile-chrome-bezel" data-name="Inner bezel" x="505" y="65" width="98" height="230" rx="18" fill="none" stroke="currentColor" stroke-opacity="0.08" stroke-width="0.75" />
+      <rect id="exit-card-mobile-dynamic-island" data-name="Dynamic island / notch" x="534" y="68" width="40" height="6" rx="3" fill="currentColor" fill-opacity="0.4" />
+    </g>
+    <g id="exit-card-mobile-screen" data-name="Phone screen" clip-path="url(#exit-card-adp-mobile-clip)">
+      
+      <g id="exit-card-mobile-screen-bg" data-name="Screen background">
+        <rect x="508" y="78" width="92" height="204" fill="url(#exit-card-adp-screen)" />
+        <rect x="508" y="78" width="92" height="204" fill="url(#exit-card-adp-dots)" />
+      </g>
+      <g id="exit-card-mobile-article" data-name="Article" transform="translate(0,-4)">
+        
+        <rect id="exit-card-mobile-article-kicker" data-name="Kicker" x="514" y="94" width="20" height="3" rx="1" fill="#0aa5c3" fill-opacity="0.75" />
+        <g id="exit-card-mobile-article-headline" data-name="Headline">
+          <rect x="514" y="101" width="80" height="5" rx="1" fill="currentColor" fill-opacity="0.6" />
+          <rect x="514" y="109" width="64" height="5" rx="1" fill="currentColor" fill-opacity="0.6" />
+        </g>
+        <g id="exit-card-mobile-article-byline" data-name="Byline">
+          <circle cx="516" cy="121" r="2" fill="currentColor" fill-opacity="0.3" />
+          <rect x="520" y="120" width="38" height="2" rx="1" fill="currentColor" fill-opacity="0.35" />
+        </g>
+        <g id="exit-card-mobile-article-hero" data-name="Hero image + play button">
+          <rect x="514" y="128" width="80" height="44" rx="3" fill="url(#exit-card-adp-hero-img)" style="fill:url(#exit-card-linearGradient83)" />
+          <circle cx="554" cy="150" r="6" fill="#ffffff" fill-opacity="0.25" />
+          <path d="m 552,147 5,3 -5,3 z" fill="#ffffff" fill-opacity="0.8" />
+        </g>
+        <g id="exit-card-mobile-article-body-1" data-name="Body paragraph 1">
+          <rect x="514" y="180" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="185" width="78" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="190" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="195" width="60" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-mobile-article-body-2" data-name="Body paragraph 2">
+          <rect x="514" y="204" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="209" width="74" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="214" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="219" width="52" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-mobile-article-body-3" data-name="Body paragraph 3">
+          <rect x="514" y="228" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="233" width="66" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="238" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="243" width="46" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+        <g id="exit-card-mobile-article-body-4" data-name="Body paragraph 4" transform="translate(0,24)">
+          <rect x="514" y="228" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="233" width="66" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="238" width="80" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+          <rect x="514" y="243" width="46" height="2" rx="1" fill="currentColor" fill-opacity="0.22" />
+        </g>
+      </g>
+      <rect x="508" y="78" width="92" height="204" fill="#041922" fill-opacity="0.72" /><rect x="508" y="140" width="92" height="142" rx="8" fill="#0B1A24" stroke="url(#exit-card-adp-brand-soft)" stroke-width="0.7" /><rect x="514" y="147" width="40" height="2.6" rx="1" fill="currentColor" fill-opacity="0.7" /><path d="M590.4 146.4 L593.6 149.6 M593.6 146.4 L590.4 149.6" stroke="#ffffff" stroke-opacity="0.7" stroke-width="0.9" stroke-linecap="round" /><rect x="514" y="156" width="22" height="14" rx="1.5" fill="currentColor" fill-opacity="0.12" /><rect x="540" y="158" width="50" height="2.2" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="540" y="163" width="34" height="1.8" rx="1" fill="currentColor" fill-opacity="0.25" /><rect x="514" y="174" width="22" height="14" rx="1.5" fill="currentColor" fill-opacity="0.12" /><rect x="540" y="176" width="50" height="2.2" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="540" y="181" width="34" height="1.8" rx="1" fill="currentColor" fill-opacity="0.25" /><rect x="514" y="192" width="22" height="14" rx="1.5" fill="currentColor" fill-opacity="0.12" /><rect x="540" y="194" width="50" height="2.2" rx="1" fill="currentColor" fill-opacity="0.5" /><rect x="540" y="199" width="34" height="1.8" rx="1" fill="currentColor" fill-opacity="0.25" /><g data-name="Ad"><rect x="514" y="212" width="80" height="50" rx="2" fill="#0AA5C3" /><use href="#exit-card-adp-neuwo-logo" x="529.20" y="233.12" width="49.60" height="7.75" /></g></g>
+    <rect id="exit-card-mobile-viewport-border" data-name="Screen inner border" x="508" y="78" width="92" height="204" rx="12" fill="none" stroke="url(#exit-card-adp-brand-soft)" stroke-opacity="0.35" stroke-width="0.75" />
+    <rect id="exit-card-mobile-home-indicator" data-name="Home indicator" x="534" y="288" width="40" height="3" rx="1.5" fill="url(#exit-card-adp-brand)" fill-opacity="0.6" />
+  </g>
+  <g id="exit-card-corner-crosshairs" data-name="Corner crosshairs" stroke="url(#exit-card-adp-brand)" stroke-width="1.25" stroke-linecap="round" opacity="0.55">
+    
+    <path d="M20 28 h10" />
+    <path d="M20 28 v10" />
+    <path d="M880 332 h-10" />
+    <path d="M880 332 v-10" />
+  </g>
+</svg>
