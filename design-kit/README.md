@@ -26,7 +26,7 @@ These are the ads shown inside every unit in the films.
 ## `stills/`: the card pictures in the neuwo.ai wireframe style
 
 - `svg/gallery/`: 26 Gallery units, editable.
-- `svg/labs/`: 29 Labs units, editable.
+- `svg/labs/`: 30 Labs units, editable.
   - Each drawing shows desktop + tablet + phone.
   - Lines use `currentColor`, so they take the text colour of the page they are placed on.
 - `png-4x/`: the same at 4x (3600x1440; desktop-only formats 3056x1360) on the neuwo.ai page colour `#080d1a`, lines `#f1f5f9`.
