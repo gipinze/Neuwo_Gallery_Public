@@ -1082,3 +1082,12 @@ h1.section-head__title { font-size: var(--neuwo-font-size-4xl); overflow-wrap: a
 /* wireframe stills (8 Dec 2026): the whole picture on the neuwo.ai page colour (desktop-only stills are 764x340) */
 .visual__img { object-fit: contain; background: #080d1a; }
 .visual__img.is-loaded ~ .visual__placeholder, .visual__placeholder:has(+ .visual__img.is-loaded) { background: #080d1a; }
+
+/* 20 Dec 2026: a card's parts (Companion card sections), small pictures with a name and one line */
+.detail__secs { margin: 0 0 var(--neuwo-space-10); }
+.detail__secs-note { margin: var(--neuwo-space-2) 0 var(--neuwo-space-4); color: var(--neuwo-color-text-muted); }
+.detail__secs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--neuwo-space-4); margin: 0; padding: 0; list-style: none; }
+.sec { display: flex; flex-direction: column; gap: var(--neuwo-space-1); }
+.sec__img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; margin-bottom: var(--neuwo-space-2); border: var(--brochure-hairline) solid var(--neuwo-glass-border); border-radius: var(--neuwo-radius-lg); background: #080d1a; }
+.sec__text { color: var(--neuwo-color-text-muted); font-size: var(--neuwo-font-size-sm); }
+@media (min-width: 48rem) { .detail__secs-grid { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); } }

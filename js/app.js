@@ -142,6 +142,17 @@
     (f.points || []).forEach(function (p) { pts.appendChild(el('li', null, [badge(p, { variant: 'green' })])); });
     pts.hidden = !(f.points || []).length;
     var pic = $('d-pic'); pic.textContent = ''; picture(f, true).forEach(function (n) { pic.appendChild(n); });
+    // 20 Dec 2026: a card can list its parts ("sections": name, text, small picture), e.g. the Companion card's widgets
+    var secs = f.sections || [], sg = $('d-secs-grid');
+    if (sg) { $('d-secs').hidden = !secs.length; sg.textContent = '';
+      $('d-secs-note').textContent = f.sectionsNote || ''; $('d-secs-note').hidden = !f.sectionsNote; }
+    if (sg) secs.forEach(function (x) {
+      sg.appendChild(el('li', { class: 'sec' }, [
+        el('img', { class: 'sec__img', src: x.image, alt: '', loading: 'lazy', decoding: 'async', width: '900', height: '540' }),
+        el('strong', { class: 'sec__name', text: x.name }),
+        el('span', { class: 'sec__text', text: x.text })
+      ]));
+    });
     var films = f.films || [];
     // devices in this order (8 Dec 2026: + tablet); the first one present, or the phone on a narrow screen
     var DEVS = [['desktop', 'Desktop'], ['tablet', 'Tablet'], ['phone', 'Phone']];
