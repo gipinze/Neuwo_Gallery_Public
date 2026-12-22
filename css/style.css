@@ -1091,3 +1091,8 @@ h1.section-head__title { font-size: var(--neuwo-font-size-4xl); overflow-wrap: a
 .sec__img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; margin-bottom: var(--neuwo-space-2); border: var(--brochure-hairline) solid var(--neuwo-glass-border); border-radius: var(--neuwo-radius-lg); background: #080d1a; }
 .sec__text { color: var(--neuwo-color-text-muted); font-size: var(--neuwo-font-size-sm); }
 @media (min-width: 48rem) { .detail__secs-grid { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); } }
+
+/* 22 Dec 2026: the sticky bar of the detail view stays above the device switch */
+.detail__top { z-index: 20; }
+.detail__films, .detail__device { position: relative; z-index: 0; isolation: isolate; }
+.labs-link a { display: inline-block; }
